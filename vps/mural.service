@@ -1,0 +1,22 @@
+[Unit]
+Description=Mural da Turma
+After=network.target
+[Service]
+User=mural
+StateDirectory=mural
+StateDirectoryMode=0700
+UMask=0077
+ExecStart=/usr/bin/python3 /usr/local/lib/mural/mural.py servir
+Restart=on-failure
+RestartSec=3
+MemoryMax=250M
+TasksMax=100
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+RestrictAddressFamilies=AF_INET AF_UNIX
+CapabilityBoundingSet=
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,18 @@
+
+mural.gabrielhpo.duckdns.org {
+    encode gzip
+    handle /api/* {
+        reverse_proxy 127.0.0.1:8099
+    }
+    handle {
+        root * /srv/mural
+        file_server
+    }
+    header {
+        ?Cache-Control no-cache
+        Content-Security-Policy "default-src 'self'; frame-ancestors 'none'; base-uri 'none'; form-action 'none'"
+        X-Content-Type-Options nosniff
+        Referrer-Policy no-referrer
+        -Server
+    }
+}

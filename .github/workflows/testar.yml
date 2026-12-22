@@ -1,0 +1,13 @@
+name: Testar
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions: { contents: read }
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 ferramentas/conferir.py
+      - run: bash -n vps/publicar.sh

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mural da Turma</title>
+<meta name="description" content="As provas, entregas e avisos da turma em um lugar só. Quem organiza publica, e o resto acompanha pelo link.">
+<meta name="robots" content="index, nofollow">
+<meta property="og:title" content="Mural da Turma">
+<meta property="og:description" content="As provas, entregas e avisos da turma em um lugar só.">
+<meta property="og:image" content="https://mural.gabrielhpo.duckdns.org/icone-512.png">
+<meta name="theme-color" content="#f7f7f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141415" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icone-cheio.png">
+<link rel="manifest" href="manifesto.json">
+<link rel="stylesheet" href="estilo.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<div id="app"><p class="carregando">Abrindo…</p></div>
+<noscript><p class="carregando">Este site precisa de JavaScript para mostrar a turma.</p></noscript>
+<dialog id="janela" aria-labelledby="t-janela"></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+</body>
+</html>

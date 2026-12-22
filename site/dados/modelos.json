@@ -1,0 +1,1301 @@
+[
+ {
+  "curso": "Engenharia de Computação",
+  "unidade": "UEMG Divinópolis",
+  "semestre": "2026/2",
+  "fonte": "https://www.uemg.br/ensino-divinopolis/horarios-de-aula",
+  "periodos": [
+   {
+    "periodo": 1,
+    "turno": "",
+    "materias": [
+     {
+      "nome": "Algoritmos e Estruturas de Dados I",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Cálculo I",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Geometria Analítica e Álgebra Linear",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Introdução a Engenharia de Computação e Ética Profissional",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Metodologia Científica",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Química",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Sociologia",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     }
+    ]
+   },
+   {
+    "periodo": 2,
+    "turno": "matutino",
+    "materias": [
+     {
+      "nome": "Algoritmos e Estruturas de Dados II",
+      "professor": "Willyan Michel Ferreira",
+      "sala": "517",
+      "aulas": [
+       [
+        5,
+        "07:00",
+        "12:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Cálculo II",
+      "professor": "Luiz Elpídio de Melo Machado",
+      "sala": "517",
+      "aulas": [
+       [
+        1,
+        "07:00",
+        "10:35"
+       ]
+      ]
+     },
+     {
+      "nome": "Desenho Técnico",
+      "professor": "Márcia Helena Ferreira",
+      "sala": "517",
+      "aulas": [
+       [
+        4,
+        "09:45",
+        "12:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Física I",
+      "professor": "Alessandro Leonardo da Silva",
+      "sala": "517",
+      "aulas": [
+       [
+        1,
+        "10:35",
+        "12:15"
+       ],
+       [
+        2,
+        "07:00",
+        "09:30"
+       ]
+      ]
+     },
+     {
+      "nome": "Inglês Instrumental",
+      "professor": "Priscila Florentino de Melo Merenciano",
+      "sala": "517",
+      "aulas": [
+       [
+        4,
+        "07:00",
+        "09:30"
+       ]
+      ]
+     },
+     {
+      "nome": "Leitura e Produção de Textos",
+      "professor": "Maurício José de Faria",
+      "sala": "517",
+      "aulas": [
+       [
+        2,
+        "09:45",
+        "12:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Matemática Discreta",
+      "professor": "Gustavo Helias Vaz da Silva",
+      "sala": "517",
+      "aulas": [
+       [
+        3,
+        "09:45",
+        "12:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Sociologia",
+      "professor": "Marcel de Almeida Freitas",
+      "sala": "517",
+      "aulas": [
+       [
+        3,
+        "07:00",
+        "09:30"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "periodo": 2,
+    "turno": "noturno",
+    "materias": [
+     {
+      "nome": "Algoritmos e Estruturas de Dados II",
+      "professor": "Willyan Michel Ferreira",
+      "sala": "517",
+      "aulas": [
+       [
+        5,
+        "18:30",
+        "22:55"
+       ],
+       [
+        6,
+        "10:35",
+        "11:25"
+       ]
+      ]
+     },
+     {
+      "nome": "Cálculo II",
+      "professor": "Luiz Elpídio de Melo Machado",
+      "sala": "517",
+      "aulas": [
+       [
+        6,
+        "07:00",
+        "10:35"
+       ]
+      ]
+     },
+     {
+      "nome": "Desenho Técnico",
+      "professor": "Márcia Helena Ferreira",
+      "sala": "517",
+      "aulas": [
+       [
+        3,
+        "18:30",
+        "21:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Física I",
+      "professor": "Guilherme Osvaldo Dias",
+      "sala": "517",
+      "aulas": [
+       [
+        4,
+        "18:30",
+        "22:55"
+       ]
+      ]
+     },
+     {
+      "nome": "Inglês Instrumental",
+      "professor": "Priscila Florentino de Melo Merenciano",
+      "sala": "517",
+      "aulas": [
+       [
+        1,
+        "20:25",
+        "22:55"
+       ]
+      ]
+     },
+     {
+      "nome": "Leitura e Produção de Textos",
+      "professor": "Levi Henrique Merenciano",
+      "sala": "517",
+      "aulas": [
+       [
+        2,
+        "20:25",
+        "22:55"
+       ]
+      ]
+     },
+     {
+      "nome": "Matemática Discreta",
+      "professor": "Gustavo Helias Vaz da Silva",
+      "sala": "517",
+      "aulas": [
+       [
+        2,
+        "18:30",
+        "20:10"
+       ],
+       [
+        3,
+        "21:15",
+        "22:05"
+       ]
+      ]
+     },
+     {
+      "nome": "Sociologia",
+      "professor": "Maria Antonieta Teixeira",
+      "sala": "517",
+      "aulas": [
+       [
+        1,
+        "18:30",
+        "20:10"
+       ],
+       [
+        3,
+        "22:05",
+        "22:55"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "periodo": 3,
+    "turno": "",
+    "materias": [
+     {
+      "nome": "Algoritmos e Estruturas de Dados III",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Cálculo III",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Eletiva I",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Fundamentos de Sistemas de Informação",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Física II",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Probabilidade e Estatística",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Sequências e Séries",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Sistemas Digitais I",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     }
+    ]
+   },
+   {
+    "periodo": 4,
+    "turno": "matutino",
+    "materias": [
+     {
+      "nome": "Administração de Banco de Dados",
+      "professor": "Fernanda Rodrigues Macedo",
+      "sala": "507",
+      "aulas": [
+       [
+        4,
+        "07:00",
+        "09:30"
+       ]
+      ]
+     },
+     {
+      "nome": "Arquitetura de Computadores I",
+      "professor": "Hewerton Luis Pereira Santiago",
+      "sala": "507",
+      "aulas": [
+       [
+        5,
+        "07:00",
+        "10:35"
+       ]
+      ]
+     },
+     {
+      "nome": "Equações Diferenciais",
+      "professor": "Núbia Gabrieli Barbosa de Camargos",
+      "sala": "507",
+      "aulas": [
+       [
+        1,
+        "08:40",
+        "11:25"
+       ]
+      ]
+     },
+     {
+      "nome": "Fundamentos de Mecânica dos Sólidos e Fluídos",
+      "professor": "Marcelo Robert Fonseca Gontijo",
+      "sala": "507",
+      "aulas": [
+       [
+        1,
+        "07:00",
+        "08:40"
+       ],
+       [
+        2,
+        "10:35",
+        "12:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Física III",
+      "professor": "Marcelo Robert Fonseca Gontijo",
+      "sala": "507",
+      "aulas": [
+       [
+        1,
+        "11:25",
+        "12:15"
+       ],
+       [
+        2,
+        "07:00",
+        "10:35"
+       ]
+      ]
+     },
+     {
+      "nome": "Métodos Numéricos Computacionais",
+      "professor": "Patrícia Mascarenhas Dias",
+      "sala": "507",
+      "aulas": [
+       [
+        4,
+        "09:45",
+        "12:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Programação Orientada a Objetos I",
+      "professor": "Cristina Maria Valadares de Lima",
+      "sala": "507",
+      "aulas": [
+       [
+        3,
+        "10:35",
+        "12:15"
+       ],
+       [
+        5,
+        "10:35",
+        "12:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Sistemas Digitais II",
+      "professor": "Marcos Alberto Saldanha",
+      "sala": "507",
+      "aulas": [
+       [
+        3,
+        "07:00",
+        "10:35"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "periodo": 4,
+    "turno": "noturno",
+    "materias": [
+     {
+      "nome": "Arquitetura de Computadores I",
+      "professor": "Hewerton Luis Pereira Santiago",
+      "sala": "518",
+      "aulas": [
+       [
+        3,
+        "21:15",
+        "22:05"
+       ],
+       [
+        6,
+        "07:00",
+        "09:30"
+       ]
+      ]
+     },
+     {
+      "nome": "Equações Diferenciais",
+      "professor": "Núbia Gabrieli Barbosa de Camargos",
+      "sala": "518",
+      "aulas": [
+       [
+        2,
+        "19:20",
+        "22:05"
+       ]
+      ]
+     },
+     {
+      "nome": "Fundamentos de Mecânica dos Sólidos e Fluídos",
+      "professor": "Marcelo Robert Fonseca Gontijo",
+      "sala": "518",
+      "aulas": [
+       [
+        1,
+        "18:30",
+        "21:15"
+       ],
+       [
+        2,
+        "18:30",
+        "19:20"
+       ]
+      ]
+     },
+     {
+      "nome": "Física III",
+      "professor": "Alessandro Leonardo da Silva",
+      "sala": "518",
+      "aulas": [
+       [
+        1,
+        "21:15",
+        "22:55"
+       ],
+       [
+        3,
+        "18:30",
+        "21:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Gerência de Projetos de Software",
+      "professor": "Hewerton Luis Pereira Santiago",
+      "sala": "518",
+      "aulas": [
+       [
+        3,
+        "22:05",
+        "22:55"
+       ],
+       [
+        4,
+        "18:30",
+        "20:10"
+       ]
+      ]
+     },
+     {
+      "nome": "Métodos Numéricos Computacionais",
+      "professor": "Patrícia Mascarenhas Dias",
+      "sala": "518",
+      "aulas": [
+       [
+        4,
+        "20:25",
+        "22:55"
+       ]
+      ]
+     },
+     {
+      "nome": "Programação Orientada a Objetos I",
+      "professor": "Cristina Maria Valadares de Lima",
+      "sala": "518",
+      "aulas": [
+       [
+        5,
+        "19:20",
+        "22:55"
+       ]
+      ]
+     },
+     {
+      "nome": "Sistemas Digitais II",
+      "professor": "Marcos Alberto Saldanha",
+      "sala": "518",
+      "aulas": [
+       [
+        2,
+        "22:05",
+        "22:55"
+       ],
+       [
+        6,
+        "09:45",
+        "12:15"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "periodo": 5,
+    "turno": "",
+    "materias": [
+     {
+      "nome": "Arquitetura de Computadores II",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Banco de Dados",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Circuitos Elétrico-Eletrônicos I",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Eletiva II",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Pesquisa Operacional",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Programação Orientada a Objetos II",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Sistemas Operacionais",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     }
+    ]
+   },
+   {
+    "periodo": 6,
+    "turno": "matutino",
+    "materias": [
+     {
+      "nome": "Análise de Sinais e Sistemas",
+      "professor": "Marcos Alberto Saldanha",
+      "sala": "520",
+      "aulas": [
+       [
+        2,
+        "07:00",
+        "10:35"
+       ]
+      ]
+     },
+     {
+      "nome": "Circuitos Elétrico-Eletrônicos II",
+      "professor": "Arismar Morais Gonçalves Júnior",
+      "sala": "520",
+      "aulas": [
+       [
+        1,
+        "07:50",
+        "11:25"
+       ]
+      ]
+     },
+     {
+      "nome": "Engenharia de Software I",
+      "professor": "Hewerton Luis Pereira Santiago",
+      "sala": "520",
+      "aulas": [
+       [
+        4,
+        "10:35",
+        "12:15"
+       ],
+       [
+        5,
+        "10:35",
+        "12:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Organização e Recuperação da Informação",
+      "professor": "Cristina Maria Valadares de Lima",
+      "sala": "520",
+      "aulas": [
+       [
+        3,
+        "07:00",
+        "09:30"
+       ]
+      ]
+     },
+     {
+      "nome": "Redes de Computadores",
+      "professor": "Hewerton Luis Pereira Santiago",
+      "sala": "520",
+      "aulas": [
+       [
+        4,
+        "07:00",
+        "10:35"
+       ]
+      ]
+     },
+     {
+      "nome": "Sistemas Distribuídos",
+      "professor": "Cristina Maria Valadares de Lima",
+      "sala": "520",
+      "aulas": [
+       [
+        5,
+        "07:00",
+        "10:35"
+       ]
+      ]
+     },
+     {
+      "nome": "Tópicos especiais: Desenvolvimento de jogos usando Godot",
+      "professor": "Marcos Alberto Saldanha",
+      "sala": "520",
+      "aulas": [
+       [
+        2,
+        "10:35",
+        "12:15"
+       ],
+       [
+        3,
+        "10:35",
+        "12:15"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "periodo": 6,
+    "turno": "noturno",
+    "materias": [
+     {
+      "nome": "Análise de Sinais e Sistemas",
+      "professor": "Marcos Alberto Saldanha",
+      "sala": "524",
+      "aulas": [
+       [
+        2,
+        "18:30",
+        "22:05"
+       ]
+      ]
+     },
+     {
+      "nome": "Circuitos Elétrico-Eletrônicos II",
+      "professor": "Arismar Morais Gonçalves Júnior",
+      "sala": "524",
+      "aulas": [
+       [
+        1,
+        "18:30",
+        "22:05"
+       ]
+      ]
+     },
+     {
+      "nome": "Engenharia de Software I",
+      "professor": "Hewerton Luis Pereira Santiago",
+      "sala": "524",
+      "aulas": [
+       [
+        4,
+        "20:25",
+        "22:55"
+       ],
+       [
+        5,
+        "18:30",
+        "19:20"
+       ]
+      ]
+     },
+     {
+      "nome": "Organização e Recuperação da Informação",
+      "professor": "Cristina Maria Valadares de Lima",
+      "sala": "524",
+      "aulas": [
+       [
+        3,
+        "20:25",
+        "22:55"
+       ]
+      ]
+     },
+     {
+      "nome": "Redes de Computadores",
+      "professor": "Hewerton Luis Pereira Santiago",
+      "sala": "524",
+      "aulas": [
+       [
+        5,
+        "19:20",
+        "22:55"
+       ]
+      ]
+     },
+     {
+      "nome": "Sistemas Distribuídos",
+      "professor": "Cristina Maria Valadares de Lima",
+      "sala": "524",
+      "aulas": [
+       [
+        3,
+        "18:30",
+        "20:10"
+       ],
+       [
+        4,
+        "18:30",
+        "20:10"
+       ]
+      ]
+     },
+     {
+      "nome": "Tópicos especiais: Desenvolvimento de jogos usando Godot",
+      "professor": "Marcos Alberto Saldanha",
+      "sala": "524",
+      "aulas": [
+       [
+        6,
+        "07:00",
+        "09:30"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "periodo": 7,
+    "turno": "",
+    "materias": [
+     {
+      "nome": "Compiladores I",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Engenharia de Software II",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Estágio Supervisionado I",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Modelagem e Simulação",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Optativa III",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Sistemas Inteligentes I",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Sistemas de Automação",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     }
+    ]
+   },
+   {
+    "periodo": 8,
+    "turno": "matutino",
+    "materias": [
+     {
+      "nome": "Compiladores II",
+      "professor": "Flávio Márcio de Moraes e Silva",
+      "sala": "524",
+      "aulas": [
+       [
+        5,
+        "07:00",
+        "10:35"
+       ]
+      ]
+     },
+     {
+      "nome": "Controle e Servomecanismo",
+      "professor": "Marcos Alberto Saldanha",
+      "sala": "524",
+      "aulas": [
+       [
+        1,
+        "07:00",
+        "10:35"
+       ]
+      ]
+     },
+     {
+      "nome": "Desenvolvimento Web",
+      "professor": "Fernanda Rodrigues Macedo",
+      "sala": "524",
+      "aulas": [
+       [
+        3,
+        "07:00",
+        "09:30"
+       ]
+      ]
+     },
+     {
+      "nome": "Estágio Supervisionado II",
+      "professor": "Marcos Alberto Saldanha",
+      "sala": "524",
+      "aulas": [
+       [
+        1,
+        "10:35",
+        "12:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Interface Homem-Máquina",
+      "professor": "Cristina Maria Valadares de Lima",
+      "sala": "524",
+      "aulas": [
+       [
+        3,
+        "09:45",
+        "10:35"
+       ],
+       [
+        4,
+        "09:45",
+        "12:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Mineração e Análise de Dados",
+      "professor": "Willyan Michel Ferreira",
+      "sala": "524",
+      "aulas": [
+       [
+        4,
+        "07:00",
+        "09:30"
+       ]
+      ]
+     },
+     {
+      "nome": "Projeto e Análise de Algoritmos",
+      "professor": "Flávio Márcio de Moraes e Silva",
+      "sala": "524",
+      "aulas": [
+       [
+        2,
+        "10:35",
+        "11:25"
+       ],
+       [
+        5,
+        "10:35",
+        "12:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Sistemas Inteligentes II",
+      "professor": "Ítallo Guilherme Machado",
+      "sala": "524",
+      "aulas": [
+       [
+        2,
+        "07:00",
+        "10:35"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "periodo": 8,
+    "turno": "noturno",
+    "materias": [
+     {
+      "nome": "Compiladores II",
+      "professor": "Flávio Márcio de Moraes e Silva",
+      "sala": "510",
+      "aulas": [
+       [
+        2,
+        "18:30",
+        "22:05"
+       ]
+      ]
+     },
+     {
+      "nome": "Controle e Servomecanismo",
+      "professor": "Marcos Alberto Saldanha",
+      "sala": "510",
+      "aulas": [
+       [
+        1,
+        "18:30",
+        "22:05"
+       ]
+      ]
+     },
+     {
+      "nome": "Desenvolvimento Web",
+      "professor": "Fernanda Rodrigues Macedo",
+      "sala": "510",
+      "aulas": [
+       [
+        5,
+        "19:20",
+        "22:05"
+       ]
+      ]
+     },
+     {
+      "nome": "Estágio Supervisionado II",
+      "professor": "Willyan Michel Ferreira",
+      "sala": "510",
+      "aulas": [
+       [
+        6,
+        "07:00",
+        "10:35"
+       ]
+      ]
+     },
+     {
+      "nome": "Estágio Supervisionado II (turma A)",
+      "professor": "Flávio Márcio de Moraes e Silva",
+      "sala": "510",
+      "aulas": [
+       [
+        1,
+        "22:05",
+        "22:55"
+       ],
+       [
+        2,
+        "22:05",
+        "22:55"
+       ]
+      ]
+     },
+     {
+      "nome": "Estágio Supervisionado II (turma B)",
+      "professor": "Willyan Michel Ferreira",
+      "sala": "510",
+      "aulas": [
+       [
+        1,
+        "22:05",
+        "22:55"
+       ],
+       [
+        2,
+        "22:05",
+        "22:55"
+       ]
+      ]
+     },
+     {
+      "nome": "Interface Homem-Máquina",
+      "professor": "Cristina Maria Valadares de Lima",
+      "sala": "510",
+      "aulas": [
+       [
+        4,
+        "20:25",
+        "22:55"
+       ],
+       [
+        5,
+        "18:30",
+        "19:20"
+       ]
+      ]
+     },
+     {
+      "nome": "Mineração e Análise de Dados",
+      "professor": "Willyan Michel Ferreira",
+      "sala": "510",
+      "aulas": [
+       [
+        3,
+        "22:05",
+        "22:55"
+       ],
+       [
+        4,
+        "18:30",
+        "20:10"
+       ]
+      ]
+     },
+     {
+      "nome": "Sistemas Inteligentes II",
+      "professor": "Ítallo Guilherme Machado",
+      "sala": "510",
+      "aulas": [
+       [
+        3,
+        "18:30",
+        "22:05"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "periodo": 9,
+    "turno": "",
+    "materias": [
+     {
+      "nome": "Computação Gráfica",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Estágio Supervisionado III",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Metodologia Científica para Computação",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Programação para Dispositivos Móveis",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Robótica",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     },
+     {
+      "nome": "Trabalho de Conclusão de Curso I",
+      "professor": "",
+      "sala": "",
+      "aulas": []
+     }
+    ]
+   },
+   {
+    "periodo": 10,
+    "turno": "matutino",
+    "materias": [
+     {
+      "nome": "Administração e Empreendedorismo",
+      "professor": "Ane Caroline Melo Ferreira",
+      "sala": "525",
+      "aulas": [
+       [
+        5,
+        "07:00",
+        "09:30"
+       ]
+      ]
+     },
+     {
+      "nome": "Ambiente e Ciência dos Materiais",
+      "professor": "Mateus Aquino Gonçalves",
+      "sala": "525",
+      "aulas": [
+       [
+        4,
+        "07:00",
+        "09:30"
+       ]
+      ]
+     },
+     {
+      "nome": "Estágio Supervisionado II",
+      "professor": "Willyan Michel Ferreira",
+      "sala": "525",
+      "aulas": [
+       [
+        1,
+        "07:00",
+        "12:15"
+       ],
+       [
+        4,
+        "09:45",
+        "12:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Microcontroladores, Microprocessadores e Aplicações",
+      "professor": "Arismar Morais Gonçalves Júnior",
+      "sala": "525",
+      "aulas": [
+       [
+        2,
+        "08:40",
+        "12:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Sistemas Inteligentes III",
+      "professor": "Ítallo Guilherme Machado",
+      "sala": "525",
+      "aulas": [
+       [
+        3,
+        "07:00",
+        "10:35"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "periodo": 10,
+    "turno": "noturno",
+    "materias": [
+     {
+      "nome": "Administração e Empreendedorismo",
+      "professor": "Paulo José Silva",
+      "sala": "225",
+      "aulas": [
+       [
+        5,
+        "18:30",
+        "21:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Ambiente e Ciência dos Materiais",
+      "professor": "Mateus Aquino Gonçalves",
+      "sala": "225",
+      "aulas": [
+       [
+        1,
+        "18:30",
+        "21:15"
+       ]
+      ]
+     },
+     {
+      "nome": "Microcontroladores, Microprocessadores e Aplicações",
+      "professor": "Arismar Morais Gonçalves Júnior",
+      "sala": "225",
+      "aulas": [
+       [
+        2,
+        "18:30",
+        "22:05"
+       ]
+      ]
+     },
+     {
+      "nome": "Sistemas Inteligentes III",
+      "professor": "Ítallo Guilherme Machado",
+      "sala": "225",
+      "aulas": [
+       [
+        4,
+        "18:30",
+        "22:05"
+       ]
+      ]
+     },
+     {
+      "nome": "Tema não informado",
+      "professor": "Fernanda Rodrigues Macedo",
+      "sala": "225",
+      "aulas": [
+       [
+        3,
+        "18:30",
+        "21:15"
+       ]
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

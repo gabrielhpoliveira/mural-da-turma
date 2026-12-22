@@ -1,0 +1,19 @@
+[Unit]
+Description=Copia de seguranca do Mural da Turma
+[Service]
+Type=oneshot
+User=mural
+StateDirectory=mural
+StateDirectoryMode=0700
+UMask=0077
+ExecStart=/usr/bin/python3 /usr/local/lib/mural/mural.py copiar
+TimeoutStartSec=300
+MemoryMax=200M
+Nice=10
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+RestrictAddressFamilies=AF_UNIX
+CapabilityBoundingSet=
