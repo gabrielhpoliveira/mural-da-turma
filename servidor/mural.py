@@ -3,6 +3,7 @@
 
   mural.py servir            atende em 127.0.0.1:8099 (o Caddy manda /api/ para ca)
   mural.py link EMAIL        gera um link de senha nova, que vale uma vez, por 48 horas
+  mural.py turma ARQUIVO     cria uma turma pronta, sem dono, e gera o link para alguem assumir
   mural.py total             quantas contas e turmas existem
   mural.py copiar            guarda a copia do dia e apaga as mais antigas
   mural.py conferir ARQUIVO  diz se uma copia esta inteira
@@ -28,7 +29,7 @@ BANCO = os.environ.get("MURAL_BANCO", "/var/lib/mural/mural.db")
 COPIAS = os.path.join(os.path.dirname(BANCO), "copias")
 PORTA = 8099
 DIA = 86400
-SESSAO, RENOVA, CONVITE = 180 * DIA, 30 * DIA, 2 * DIA
+SESSAO, RENOVA, CONVITE, POSSE = 180 * DIA, 30 * DIA, 2 * DIA, 30 * DIA
 MAX_CORPO = 100_000
 MAX_CONTAS, MAX_TURMAS, MAX_CANAIS, MAX_POSTS, MAX_INFOS, MAX_PESSOAS = 5000, 10, 60, 3000, 30, 500
 CORES = 8
@@ -72,6 +73,8 @@ CREATE TABLE IF NOT EXISTS post(
 CREATE TABLE IF NOT EXISTS feito(
   conta INTEGER NOT NULL REFERENCES conta ON DELETE CASCADE, post INTEGER NOT NULL REFERENCES post ON DELETE CASCADE,
   PRIMARY KEY(conta, post));
+CREATE TABLE IF NOT EXISTS posse(
+  hash TEXT PRIMARY KEY, turma INTEGER NOT NULL REFERENCES turma ON DELETE CASCADE, vence INTEGER NOT NULL);
 CREATE INDEX IF NOT EXISTS sessao_conta ON sessao(conta);
 CREATE INDEX IF NOT EXISTS membro_conta ON membro(conta);
 CREATE INDEX IF NOT EXISTS canal_turma ON canal(turma);
@@ -135,6 +138,7 @@ def copiar(manter=14):
         c.execute("PRAGMA journal_mode=DELETE")
         c.execute("DELETE FROM sessao")
         c.execute("DELETE FROM senha_nova")
+        c.execute("DELETE FROM posse")
         c.execute("VACUUM")
     n = conferir(tmp)
     os.replace(tmp, fim)
@@ -558,17 +562,42 @@ def ler_turma(c):
     return d
 
 
-def criar_turma(p, db, x, c):
-    d = ler_turma(c)
-    minhas = db.execute("SELECT count(*) FROM membro WHERE conta=? AND papel='dono'", (x["id"],)).fetchone()[0]
+def caber_turma(db, conta):
+    minhas = db.execute("SELECT count(*) FROM membro WHERE conta=? AND papel='dono'", (conta,)).fetchone()[0]
     if minhas >= MAX_TURMAS:
-        raise Erro(409, f"Cada conta pode criar até {MAX_TURMAS} turmas.")
+        raise Erro(409, f"Cada conta pode ter até {MAX_TURMAS} turmas.")
+
+
+def criar_turma(p, db, x, c):
+    caber_turma(db, x["id"])
+    i = nova_turma(db, c)
+    db.execute("INSERT INTO membro(turma,conta,papel) VALUES(?,?,'dono')", (i, x["id"]))
+    return i
+
+
+def nova_turma(db, c):
+    d = ler_turma(c)
     i = db.execute("INSERT INTO turma(codigo,agenda,nome,curso,semestre,inicio,fim,criada) VALUES(?,?,?,?,?,?,?,?)",
                    (codigo_novo(), codigo_novo(), *d.values(), agora())).lastrowid
-    db.execute("INSERT INTO membro(turma,conta,papel) VALUES(?,?,'dono')", (i, x["id"]))
     db.execute("INSERT INTO canal(turma,nome,tipo,cor) VALUES(?,'Geral','geral',0)", (i,))
     gravar_materias(db, i, c.get("materias", []))
     return i
+
+
+def assumir_turma(p, db, x, c):
+    """Quem abre o link de posse vira o dono. O link vale uma vez, e so para turma que ainda nao tem dono."""
+    freio.usar(("link", p.ip()), 60, 900)
+    h = resumo(ler_linha(c, "token", "link", 100, 1))
+    t = db.execute("SELECT turma FROM posse WHERE hash=? AND vence>? AND NOT EXISTS("
+                   "SELECT 1 FROM membro WHERE membro.turma=posse.turma AND papel='dono')", (h, agora())).fetchone()
+    if not t:
+        raise Erro(403, "Este link já foi usado ou venceu.")
+    caber_turma(db, x["id"])
+    db.execute("DELETE FROM posse WHERE turma=?", (t["turma"],))
+    db.execute("INSERT INTO membro(turma,conta,papel) VALUES(?,?,'dono') "
+               "ON CONFLICT(turma,conta) DO UPDATE SET papel='dono'", (t["turma"], x["id"]))
+    mexeu(db, t["turma"])
+    return t["turma"]
 
 
 def entrar_turma(p, db, x, c):
@@ -824,7 +853,7 @@ def agenda(p, db, codigo):
 CONTAS = {"criar": criar, "entrar": entrar, "sair": sair, "senha": trocar_senha, "senha-link": senha_pelo_link,
           "apagar-conta": apagar_conta}
 # Criam ou entram em uma turma: devolvem o numero dela
-CHEGADA = {"turma-criar": criar_turma, "turma-entrar": entrar_turma}
+CHEGADA = {"turma-criar": criar_turma, "turma-entrar": entrar_turma, "turma-assumir": assumir_turma}
 # Mexem em uma turma onde a pessoa ja esta
 ACOES = {"turma-editar": editar_turma, "turma-codigo": trocar_codigo, "turma-apagar": apagar_turma,
          "turma-sair": sair_turma, "pessoa-editar": editar_pessoa, "pessoa-tirar": tirar_pessoa,
@@ -945,6 +974,34 @@ class Pedido(BaseHTTPRequestHandler):
     do_GET = do_POST = atender
 
 
+class SemConta(Acesso):
+    """Preenche uma turma pela linha de comando, com as mesmas validacoes do site."""
+    def __init__(self, db, turma):
+        self.db, self.turma, self.conta, self.papel, self.admin = db, turma, None, "dono", True
+
+
+def turma_pronta(c):
+    """Cria a turma descrita em c. Em infos e posts, "canal" e o nome do canal."""
+    with closing(abrir()) as db:
+        db.execute("BEGIN IMMEDIATE")
+        try:
+            i = nova_turma(db, c)
+            a = SemConta(db, i)
+            ids = {x["nome"]: x["id"] for x in db.execute("SELECT id, nome FROM canal WHERE turma=?", (i,))}
+            for x in c.get("infos", []):
+                salvar_info(a, {**x, "canal": ids[x["canal"]]})
+            for x in reversed(c.get("posts", [])):
+                salvar_post(a, {**x, "canal": ids[x["canal"]]})
+            token = secrets.token_urlsafe(32)
+            db.execute("INSERT INTO posse VALUES(?,?,?)", (resumo(token), i, agora() + POSSE))
+            codigo = db.execute("SELECT codigo FROM turma WHERE id=?", (i,)).fetchone()[0]
+            db.execute("COMMIT")
+        except BaseException:
+            db.execute("ROLLBACK")
+            raise
+    return f"{SITE}/#/t/{codigo}", f"{SITE}/#/assumir/{token}"
+
+
 def link_senha(email):
     with closing(abrir()) as db:
         x = db.execute("SELECT id, nome FROM conta WHERE email=?", (email.strip().lower(),)).fetchone()
@@ -968,6 +1025,9 @@ def main(a):
         print(f"cópia pronta: {arq} ({contas} contas, {turmas} turmas)")
     elif len(a) == 2 and a[0] == "conferir":
         print("cópia inteira: %d contas, %d turmas" % tuple(conferir(a[1])))
+    elif len(a) == 2 and a[0] == "turma":
+        with open(a[1], encoding="utf-8") as f:
+            print("Da turma: %s\nPara assumir, vale uma vez, por 30 dias: %s" % turma_pronta(json.load(f)))
     elif len(a) == 2 and a[0] == "link":
         print(link_senha(a[1]))
     else:

@@ -107,9 +107,10 @@ export function outroMes(anoMes, passo) {
 export function semestreAtual(hoje) {
   const ano = +hoje.slice(0, 4), m = mesDe(hoje);
   // No fim do ano quem cria uma turma ja esta pensando na proxima
-  if (m === 11) return { semestre: `${ano + 1}/1`, inicio: `${ano + 1}-02-08`, fim: `${ano + 1}-07-10` };
-  return m < 6 ? { semestre: `${ano}/1`, inicio: `${ano}-02-08`, fim: `${ano}-07-10` }
-    : { semestre: `${ano}/2`, inicio: `${ano}-08-02`, fim: `${ano}-12-18` };
+  // Datas da UEMG em 2027: Resolucao COEPE 582/2026, das aulas dos veteranos ate o exame especial
+  const a = m === 11 ? ano + 1 : ano;
+  return m < 6 || m === 11 ? { semestre: `${a}/1`, inicio: `${a}-03-01`, fim: `${a}-07-17` }
+    : { semestre: `${a}/2`, inicio: `${a}-08-02`, fim: `${a}-12-17` };
 }
 
 /** Linhas do horario: um bloco por aula, com os dias em colunas. */

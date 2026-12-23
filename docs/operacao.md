@@ -20,6 +20,16 @@ sudo -u mural python3 /usr/local/lib/mural/mural.py link EMAIL
 
 Confirme antes que o pedido veio mesmo do dono da conta.
 
+## Turma pronta para alguém assumir
+
+Cria uma turma sem dono a partir de um JSON, com os mesmos campos do site, e mostra o link da turma e o de posse:
+
+```sh
+sudo -u mural python3 /usr/local/lib/mural/mural.py turma ARQUIVO
+```
+
+Quem abrir o link de posse e entrar com uma conta vira o dono. Ele vale uma vez, por 30 dias: mande só para essa pessoa.
+
 ## Cópia de segurança
 
 O `mural-copia.timer` guarda uma cópia por dia em `/var/lib/mural/copias`, às 4h40, e mantém as 14 últimas. Elas ficam no mesmo servidor: se ele for perdido, vão junto.

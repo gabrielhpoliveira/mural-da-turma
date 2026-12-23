@@ -121,6 +121,10 @@ async function ir() {
       irPara('turmas');
     });
   }
+  if (onde === 'assumir') {
+    return recado('Esta turma é sua', 'Entre ou crie sua conta para virar o dono dela. O link vale uma vez.',
+      '<button class="btn principal" data-acao="assumir">Assumir a turma</button>');
+  }
   if (onde !== 't') {
     const ultima = lembrar('ultima');
     if (!onde && ultima) return location.replace(`#/t/${ultima}/inicio`);
@@ -249,6 +253,15 @@ const ACOES = {
     })
   }),
 
+  assumir: () => comConta('Com a sua conta você passa a ser o dono da turma.', async () => {
+    const token = location.hash.split('/')[2];
+    try {
+      const d = await enviar('turma-assumir', { token });
+      await lerConta();
+      location.replace(`#/t/${d.turma.codigo}/inicio`);
+      avisar('Pronto, a turma é sua.');
+    } catch (e) { avisar(e.message); }
+  }),
   'turma-criar': () => comConta('Quem cria a turma precisa de uma conta. A turma só precisa do link.', async () => {
     const ms = await lerModelos();
     J.formTurma({

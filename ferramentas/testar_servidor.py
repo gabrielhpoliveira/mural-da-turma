@@ -166,6 +166,23 @@ class Cargos(Base):
                                    cuida=[self.canal["Geral"]]), 404)
 
 
+class Posse(Base):
+    def test_link_de_posse_vale_uma_vez(self):
+        link, posse = mural.turma_pronta({
+            **TURMA, "materias": [{"nome": "Física II"}],
+            "infos": [{"canal": "Geral", "titulo": "Regras", "texto": "x"}],
+            "posts": [{"canal": "Física II", "tipo": "prova", "titulo": "P1", "data": "2027-04-01"}]})
+        codigo, token = link.rsplit("/", 1)[1], posse.rsplit("/", 1)[1]
+        self.assertEqual(Pessoa().nao("turma-assumir", token=token), 401)
+        p = Pessoa("Davi Novo")
+        p.ok("turma-entrar", codigo=codigo)
+        self.assertEqual(p.nao("turma-assumir", token="errado"), 403)
+        r = p.ok("turma-assumir", token=token)
+        self.assertEqual((r["eu"]["papel"], r["posts"][0]["titulo"], r["posts"][0]["autor"]), ("dono", "P1", ""))
+        self.assertEqual(self.dono.nao("turma-assumir", token=token), 403)
+        self.assertEqual(len(p.ver(codigo)[1]["pessoas"]), 1)
+
+
 class Publicacoes(Base):
     def test_prova_exige_data_e_aviso_nao(self):
         c = {"turma": self.t, "canal": self.canal["Geral"], "titulo": "P1"}
